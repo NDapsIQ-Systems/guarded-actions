@@ -1,0 +1,5 @@
+{
+  "auto_refund_limit": 100,
+  "human_refund_limit": 500,
+  "cancellable_statuses": ["processing"]
+}
