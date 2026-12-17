@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 import json
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any, Protocol
 
@@ -17,6 +17,6 @@ class JsonlAudit:
         path.parent.mkdir(parents=True, exist_ok=True)
 
     def __call__(self, record: dict[str, Any]) -> None:
-        line = json.dumps({"ts": datetime.now(timezone.utc).isoformat(timespec="seconds"), **record}, sort_keys=True)
+        line = json.dumps({"ts": datetime.now(UTC).isoformat(timespec="seconds"), **record}, sort_keys=True)
         with self.path.open("a", encoding="utf-8") as fh:
             fh.write(line + "\n")
