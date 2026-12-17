@@ -1,0 +1,18 @@
+{
+  "A100": {
+    "paid": 80.0,
+    "status": "shipped"
+  },
+  "A200": {
+    "paid": 450.0,
+    "status": "shipped"
+  },
+  "A300": {
+    "paid": 1200.0,
+    "status": "shipped"
+  },
+  "A400": {
+    "paid": 60.0,
+    "status": "processing"
+  }
+}
